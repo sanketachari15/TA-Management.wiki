@@ -3,8 +3,7 @@
 ## Backend
 1. Created schema models - students, professors and courses using mongoose modeling with mongo.
 2. Created add, getAll and get, Express APIs for the above mentioned modules.
-3. Created test cases for the above mentioned express APIs.
-4. Deployed the APIs on Heroku.  
+3. Created test cases for the above mentioned express APIs. 
 
 
 ## Front end
