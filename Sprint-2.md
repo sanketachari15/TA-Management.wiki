@@ -1,12 +1,14 @@
 # Features:
 
 ## Backend
-1. 
+1. Created schema models - students, professors and courses using mongoose modeling with mongo.
+2. Created add, getAll and get, Express APIs for the above mentioned modules.
+3. Created test cases for the above mentioned express APIs.
+4. Deployed the APIs on Heroku.  
 
 
 ## Front end
 1. PDF Viewer - Show student's resume on click event
 2. Student profile page - Basic UI 
 3. Course detail page
-
 
