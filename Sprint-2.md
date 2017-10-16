@@ -12,3 +12,6 @@
 2. Student profile page - Basic UI 
 3. Course detail page
 
+## Testing
+1. 20 unit test cases which primarily focuses on testing of professor component and data service component.  
+2. 4 e2e test cases. Working on more e2e testing.
