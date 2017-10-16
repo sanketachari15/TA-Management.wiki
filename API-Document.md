@@ -3,7 +3,7 @@
 ## URL - localhost:3000/students
 ### Sample request body - 
 {
-  "FirstName": "Sanket2",
+  "FirstName": "Sanket2",  
   "LastName": "Aachari2",
   "GradOrUndergrad": "Grad",
   "SchoolYear": "2",
