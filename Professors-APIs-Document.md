@@ -24,3 +24,70 @@
         "Aproximation Algo"  
     ]  
 }  
+
+# API2 - Getting all the professors from the professors table
+## Get Request
+## URL - localhost:3000/professors
+### Sample response body
+{  
+    "professors": [  
+        {  
+            "_id": "59e53e2fd42715f931f08610",  
+            "FirstName": "TestProf1",  
+            "LastName": "TestProf1",  
+            "Sem": "Fall2017",  
+            "Email": "TestProf1TestProf1@ufl.edu",  
+            "WebsiteLink": "xyzTestProf1",  
+            "TeachingCourses": [  
+                "TestSub11",  
+                "TestSub12"  
+            ]  
+        },  
+        {  
+            "_id": "59e53e2fd42715f931f08611",  
+            "FirstName": "TestProf2",  
+            "LastName": "TestProf2",  
+            "Sem": "Fall2017",  
+            "Email": "TestProf2TestProf2@ufl.edu",  
+            "WebsiteLink": "xyzTestProf2",  
+            "TeachingCourses": [  
+                "TestSub21",  
+                "TestSub22"  
+            ]  
+        },  
+        {  
+            "_id": "59e54add59daa76734d5f1a9",  
+            "FirstName": "Alper",  
+            "LastName": "Ungor",  
+            "Sem": "Fall2017",  
+            "Email": "alperUngor@ufl.edu",  
+            "WebsiteLink": "ungorTest",  
+            "__v": 0,  
+            "TeachingCourses": [    
+                "AOA",  
+                "Aproximation Algo"   
+            ]  
+        }  
+    ]  
+}  
+
+# API3 - Getting a specific professor through professor email from the professors table
+## Get Request
+## URL - localhost:3000/professors/TestProf1TestProf1@ufl.edu
+### Sample response body
+{  
+    "professor": [  
+        {  
+            "_id": "59e53e2fd42715f931f08610",  
+            "FirstName": "TestProf1",  
+            "LastName": "TestProf1",  
+            "Sem": "Fall2017",  
+            "Email": "TestProf1TestProf1@ufl.edu",  
+            "WebsiteLink": "xyzTestProf1",  
+            "TeachingCourses": [  
+                "TestSub11",  
+                "TestSub12"  
+            ]  
+        }  
+    ]  
+}  
