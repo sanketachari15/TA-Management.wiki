@@ -11,7 +11,7 @@ npm run testBackendWatch, 15 test cases are there right now.
 
 ## Front end
 1. PDF Viewer - Show student's resume on click event
-2. Student profile page - Basic UI 
+2. Student profile page - Updating GPA and Basic Information, Viewing and Uploading Resume.
 3. Course detail page
 
 ## Front end testing
