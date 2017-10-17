@@ -2,7 +2,7 @@
 ## POST request
 ## URL - localhost:3000/students
 ### Sample request body - 
-{
+{  
   "FirstName": "Sanket2",  
   "LastName": "Aachari2",  
   "GradOrUndergrad": "Grad",  
@@ -14,7 +14,7 @@
   "ResumeLink": "mnoTest"  
 }
 ###  Sample response body - 
-{
+{  
     "__v": 0,  
     "UFID": "123456",  
     "FirstName": "Sanket2",  
