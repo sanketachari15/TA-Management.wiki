@@ -1,7 +1,7 @@
 # Features:
 
 ## Backend
-1. Created ProfCourses model - Get, delete, post patch requests and test cases for it.
+1. Created ProfCourses model - Get, delete, post, patch requests and test cases for it.
 2. Created TA model - Get and Post TAs, added test cases for it.
 
 ## Backend Testing
