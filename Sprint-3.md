@@ -11,4 +11,5 @@
 ## Frontend
 1. Carousel on home page - Dynamic photos
 2. Professor component Messaging feature.
-3. Manager home page - List courses and TAs, remove TAs
+3. Notification badges in Professor home page
+4. Manager home page - List courses and TAs, remove TAs
