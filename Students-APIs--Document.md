@@ -100,3 +100,53 @@
     ]  
 }  
 
+# API4 - Deleting a specific student through UFID in the student table
+## DELETE request
+## URL - localhost:3000/students/123456789011
+### Sample response body - 
+{
+    "student": {
+        "_id": "5a01dfc14a26730fb6eefbaf",
+        "__v": 0,
+        "UFID": "123456789011",
+        "FirstName": "John",
+        "LastName": "Johansson",
+        "GradOrUndergrad": "Undergrad",
+        "SchoolYear": 2,
+        "Sem": "Fall2017",
+        "InterestLevel": 2,
+        "Email": "johnjohansson@ufl.edu",
+        "ResumeLink": "resumeOfTest1",
+        "GPA": 3.66,
+        "CourseMostInterestedIn": [
+            "COP5615: Distributed Operating Systems",
+            "CEN5035: Software Engineering"
+        ]
+    }
+}
+
+# API5 - Updating a specific student through UFID in the student table
+## PATCH request
+## URL - localhost:3000/students/123456789011
+### Sample request body -
+{ "InterestLevel": 5 }
+### Sample response body - 
+{
+    "student": {
+        "_id": "5a012efddfbf7cd906986e5b",
+        "UFID": "123456789011",
+        "FirstName": "John",
+        "LastName": "Johansson",
+        "GradOrUndergrad": "Undergrad",
+        "SchoolYear": 2,
+        "Sem": "Fall2017",
+        "InterestLevel": 5,
+        "Email": "johnjohansson@ufl.edu",
+        "ResumeLink": "resumeOfTest1",
+        "GPA": 3.66,
+        "CourseMostInterestedIn": [
+            "COP5615: Distributed Operating Systems",
+            "CEN5035: Software Engineering"
+        ]
+    }
+}
