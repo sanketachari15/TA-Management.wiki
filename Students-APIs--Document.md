@@ -131,22 +131,22 @@
 ### Sample request body -
 { "InterestLevel": 5 }
 ### Sample response body - 
-{
-    "student": {
-        "_id": "5a012efddfbf7cd906986e5b",
-        "UFID": "123456789011",
-        "FirstName": "John",
-        "LastName": "Johansson",
-        "GradOrUndergrad": "Undergrad",
-        "SchoolYear": 2,
-        "Sem": "Fall2017",
-        "InterestLevel": 5,
-        "Email": "johnjohansson@ufl.edu",
-        "ResumeLink": "resumeOfTest1",
-        "GPA": 3.66,
-        "CourseMostInterestedIn": [
-            "COP5615: Distributed Operating Systems",
-            "CEN5035: Software Engineering"
-        ]
-    }
-}
+{  
+    "student": {  
+        "_id": "5a012efddfbf7cd906986e5b",  
+        "UFID": "123456789011",  
+        "FirstName": "John",  
+        "LastName": "Johansson",  
+        "GradOrUndergrad": "Undergrad",  
+        "SchoolYear": 2,  
+        "Sem": "Fall2017",  
+        "InterestLevel": 5,  
+        "Email": "johnjohansson@ufl.edu",  
+        "ResumeLink": "resumeOfTest1",  
+        "GPA": 3.66,  
+        "CourseMostInterestedIn": [  
+            "COP5615: Distributed Operating Systems",  
+            "CEN5035: Software Engineering"  
+        ]  
+    }  
+}  
