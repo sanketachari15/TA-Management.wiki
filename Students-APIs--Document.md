@@ -1,3 +1,8 @@
+# Status Codes used in the APIs
+## 200 - OK
+## 400 - Bad Request
+## 404 - Resource Not Found
+
 # API1 - Inserting a new student in the students table
 ## POST request
 ## URL - localhost:3000/students
