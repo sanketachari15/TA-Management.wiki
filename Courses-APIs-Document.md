@@ -1,3 +1,8 @@
+# Status Codes used in the APIs
+### 200 - OK
+### 400 - Bad Request
+### 404 - Resource Not Found
+
 # API1 - Inserting new course into the Courses table
 ## POST Request
 ## URL - localhost:3000/courses
@@ -94,6 +99,31 @@
 
 # API3 - Getting a specific course through course code from the Courses table
 ## GET Request
+## URL - localhost:3000/courses/Test1
+### Sample response body
+{  
+    "course": [  
+        {  
+            "_id": "59e53e2fd42715f931f0860e",  
+            "Code": "Test1",  
+            "Name": "TestCourse1",  
+            "Sem": "Fall2017",  
+            "Department": "CSE",  
+            "CourseCredits": 3,  
+            "ProfessorFullName": "TestProf1",  
+            "ProfessorEmail": "TestProf1TestProf1@ufl.edu",  
+            "CourseScheduleLink": "courseScheduleTest1",  
+            "CourseSyllabusLink": "courseSyllabusTest1",  
+            "MaxStudents": 50,  
+            "TAs": [  
+                "17162351"  
+            ]  
+        }  
+    ]  
+}  
+
+# API4 - Deleting a specific course through course code from the Courses table
+## DELETE Request
 ## URL - localhost:3000/courses/Test1
 ### Sample response body
 {  
