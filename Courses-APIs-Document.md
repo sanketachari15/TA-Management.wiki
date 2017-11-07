@@ -146,3 +146,33 @@
         }  
     ]  
 }  
+
+# API4 - Updating a specific course through course code from the Courses table
+## PATCH Request
+## URL - localhost:3000/courses/Test1
+### Sample request body
+{  
+    "ProfessorFullName": "TestProf3",  
+    "MaxStudents": 100  
+}  
+### Sample response body
+{  
+    "course": [  
+        {  
+            "_id": "59e53e2fd42715f931f0860e",  
+            "Code": "Test1",  
+            "Name": "TestCourse1",  
+            "Sem": "Fall2017",  
+            "Department": "CSE",  
+            "CourseCredits": 3,  
+            "ProfessorFullName": "TestProf1",  
+            "ProfessorEmail": "TestProf1TestProf1@ufl.edu",  
+            "CourseScheduleLink": "courseScheduleTest1",  
+            "CourseSyllabusLink": "courseSyllabusTest1",  
+            "MaxStudents": 50,  
+            "TAs": [  
+                "17162351"  
+            ]  
+        }  
+    ]  
+}  
