@@ -1,0 +1,14 @@
+# Features:
+
+## Frontend
+1. Manager - Display student list, allow or reject applications
+2. Manager - Display announcements, messages, send messages
+
+
+## Backend
+1. Created Manager model - Get, post requests.
+
+
+## Backend Testing
+1. Test cases for Manager model.
+
