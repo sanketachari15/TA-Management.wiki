@@ -12,3 +12,6 @@
 ## Backend Testing
 1. Test cases for Manager model.
 
+## E2E Testing
+1. 8 test cases for Professor component
+2. 6 test cases for Manager component
