@@ -1,6 +1,6 @@
 # API1 - Inserting a new professor into the professor table
 ## POST Request
-## URL - localhost:3000/professors
+## URL - localhost:3000/api/professors
 ### Sample request body
 {  
   "FirstName": "Alper",  
@@ -27,7 +27,7 @@
 
 # API2 - Getting all the professors from the professors table
 ## Get Request
-## URL - localhost:3000/professors
+## URL - localhost:3000/api/professors
 ### Sample response body
 {  
     "professors": [  
@@ -73,7 +73,7 @@
 
 # API3 - Getting a specific professor through professor email from the professors table
 ## Get Request
-## URL - localhost:3000/professors/TestProf1TestProf1@ufl.edu
+## URL - localhost:3000/api/professors/TestProf1TestProf1@ufl.edu
 ### Sample response body
 {  
     "professor": [  
