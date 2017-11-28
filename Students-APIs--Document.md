@@ -5,7 +5,11 @@
 
 # API1 - Inserting a new student in the students table
 ## POST request
+## VERSION v1.0
 ## URL - localhost:3000/students
+### Request Information
+***
+
 ### Sample request body - 
 {  
   "FirstName": "Sanket2",  
@@ -18,6 +22,7 @@
   "Email": "sanketAachari2@ufl.edu",  
   "ResumeLink": "mnoTest"  
 }
+
 ###  Sample response body - 
 {  
     "__v": 0,  
