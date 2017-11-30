@@ -9,6 +9,7 @@ Visit the following to find the documentation for various backend APIs used in t
 5. [Student's Home API document](https://github.com/sanketachari15/TA-Management/wiki/Student-Home-API's-Document)
 6. [ProfCourses API document](https://github.com/sanketachari15/TA-Management/wiki/ProfCourses-APIs-Document)
 7. [TA API document](https://github.com/sanketachari15/TA-Management/wiki/TA-APIs-Document)
+8. [Sign Up and Login API document](https://github.com/sanketachari15/TA-Management/wiki/Sign-Up-and-Login-API-Document)
 
 Also to find various project sprints summery, visit - 
 * [Sprint1 wiki](https://github.com/sanketachari15/TA-Management/wiki/Sprint-1) 
