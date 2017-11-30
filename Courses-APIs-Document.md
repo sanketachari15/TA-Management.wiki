@@ -5,7 +5,7 @@
 
 # API1 - Inserting new course into the Courses table
 ## POST Request
-## URL - localhost:3000/courses
+## URL - localhost:3000/api/courses
 ### Sample request body
 {  
   "Code": "CN124",  
@@ -41,7 +41,7 @@
 
 # API2 - Getting all the courses from the Courses table
 ## GET Request
-## URL - localhost:3000/courses
+## URL - localhost:3000/api/courses
 ### Sample response body
 {  
     "courses": [  
@@ -99,7 +99,7 @@
 
 # API3 - Getting a specific course through course code from the Courses table
 ## GET Request
-## URL - localhost:3000/courses/Test1
+## URL - localhost:3000/api/courses/Test1
 ### Sample response body
 {  
     "course": [  
@@ -124,7 +124,7 @@
 
 # API4 - Deleting a specific course through course code from the Courses table
 ## DELETE Request
-## URL - localhost:3000/courses/Test1
+## URL - localhost:3000/api/courses/Test1
 ### Sample response body
 {  
     "course": [  
@@ -149,7 +149,7 @@
 
 # API4 - Updating a specific course through course code from the Courses table
 ## PATCH Request
-## URL - localhost:3000/courses/Test1
+## URL - localhost:3000/api/courses/Test1
 ### Sample request body
 {  
     "ProfessorFullName": "TestProf3",  
