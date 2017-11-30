@@ -59,6 +59,7 @@
 ```
 # API2 - Getting all the students in the student table
 ## GET request
+## VERSION v1.0
 ## URL - localhost:3000/api/students
 ### Sample response body - 
 ```json
@@ -109,6 +110,7 @@
 ```
 # API3 - Getting a specific student through UFID in the student table
 ## GET request
+## VERSION v1.0
 ## URL - localhost:3000/api/students/123456789011
 ### Sample response body - 
 ```json
@@ -132,6 +134,7 @@
 ```
 # API4 - Deleting a specific student through UFID in the student table
 ## DELETE request
+## VERSION v1.0
 ## URL - localhost:3000/api/students/123456789011
 ### Sample response body - 
 ```json
@@ -158,6 +161,7 @@
 ```
 # API5 - Updating a specific student through UFID in the student table
 ## PATCH request
+## VERSION v1.0
 ## URL - localhost:3000/api/students/123456789011
 ### Sample request body -
 ```json
