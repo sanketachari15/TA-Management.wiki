@@ -7,37 +7,40 @@
 ## POST request
 ## VERSION v1.0
 ## URL - localhost:3000/api/students
-### Request Information
+### Request Information - 
 ***
 
 ### Sample request body - 
 ```json
 {  
-  "FirstName": "Sanket2",  
-  "LastName": "Aachari2",  
-  "GradOrUndergrad": "Grad",  
-  "SchoolYear": "2",  
-  "Sem": "Fall2017",  
-  "CourseMostInterestedIn": "CN123",  
-  "InterestLevel": "5",  
-  "Email": "sanketAachari2@ufl.edu",  
-  "ResumeLink": "mnoTest"  
+  "UFID": "123456789011",
+  "FirstName": "John",
+  "LastName": "Johansson",
+  "GradOrUndergrad": "Undergrad",
+  "SchoolYear": 2,
+  "Sem": "Fall2017",
+  "CourseMostInterestedIn": ["COP5615: Distributed Operating Systems", "CEN5035: Software Engineering"],
+  "InterestLevel": 2,
+  "Email": "johnjohansson@ufl.edu",
+  "ResumeLink": "https://vadimdez.github.io/ng2-pdf-viewer/pdf-test.pdf",
+  "GPA": 3.66 
 }
 ```
 ###  Sample response body - 
 ```json
 {  
     "__v": 0,  
-    "UFID": "123456",  
-    "FirstName": "Sanket2",  
-    "LastName": "Aachari2",  
-    "GradOrUndergrad": "Grad",  
-    "SchoolYear": 2,  
-    "Sem": "Fall2017",  
-    "CourseMostInterestedIn": "CN123",  
-    "InterestLevel": 5,  
-    "Email": "sanketAachari2@ufl.edu",  
-    "ResumeLink": "mnoTest",  
+    "UFID": "123456789011",
+    "FirstName": "John",
+    "LastName": "Johansson",
+    "GradOrUndergrad": "Undergrad",
+    "SchoolYear": 2,
+    "Sem": "Fall2017",
+    "CourseMostInterestedIn": ["COP5615: Distributed Operating Systems", "CEN5035: Software Engineering"],
+    "InterestLevel": 2,
+    "Email": "johnjohansson@ufl.edu",
+    "ResumeLink": "https://vadimdez.github.io/ng2-pdf-viewer/pdf-test.pdf",
+    "GPA": 3.66, 
     "_id": "59e5475c59daa76734d5f1a8"  
 }
 ```
@@ -56,7 +59,7 @@
             "GradOrUndergrad": "Undergrad",  
             "SchoolYear": 2,  
             "Sem": "Fall2017",  
-            "CourseMostInterestedIn": "CN123",  
+            "CourseMostInterestedIn": ["COP5615: Distributed Operating Systems", "CEN5035: Software Engineering"],  
             "InterestLevel": 2,  
             "Email": "test1Test1@ufl.edu",  
             "ResumeLink": "resumeOfTest1"  
@@ -69,7 +72,7 @@
             "GradOrUndergrad": "Undergrad",  
             "SchoolYear": 2,  
             "Sem": "Fall2017",  
-            "CourseMostInterestedIn": "CN123",  
+            "CourseMostInterestedIn": ["COP5615: Distributed Operating Systems", "CEN5035: Software Engineering"],  
             "InterestLevel": 3,  
             "Email": "test2Test2@ufl.edu",  
             "ResumeLink": "resumeOfTest2"  
@@ -82,7 +85,7 @@
             "GradOrUndergrad": "Grad",  
             "SchoolYear": 2,  
             "Sem": "Fall2017",  
-            "CourseMostInterestedIn": "CN123",  
+            "CourseMostInterestedIn": ["COP5615: Distributed Operating Systems", "CEN5035: Software Engineering"],  
             "InterestLevel": 5,  
             "Email": "sanketAachari2@ufl.edu",  
             "ResumeLink": "mnoTest",  
@@ -106,7 +109,7 @@
             "GradOrUndergrad": "Undergrad",  
             "SchoolYear": 2,  
             "Sem": "Fall2017",  
-            "CourseMostInterestedIn": "CN123",  
+            "CourseMostInterestedIn": ["COP5615: Distributed Operating Systems", "CEN5035: Software Engineering"],  
             "InterestLevel": 2,  
             "Email": "test1Test1@ufl.edu",  
             "ResumeLink": "resumeOfTest1"  
