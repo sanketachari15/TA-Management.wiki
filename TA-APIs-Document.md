@@ -27,6 +27,7 @@
 
 # API1 - Getting all entries from TA table
 ## GET Request
+## VERSION v1.0
 ## URL - localhost:3000/api/tas
 ### Sample response body
     [
@@ -134,6 +135,7 @@
 
 # API2 - Get all entries from TA table for specific course
 ## GET Request
+## VERSION v1.0
 ## URL - localhost:3000/api/tas/COP5615: Distributed Operating Systems
 ### Sample response body
     [
@@ -201,6 +203,7 @@
 
 # API3 - Delete specific TA from TA table
 ## Delete Request
+## VERSION v1.0
 ## URL - localhost:3000/api/tas/123456789011
 ### Sample response body
     {
@@ -226,6 +229,7 @@
 
 # API3 - Inserting new TA specific TA from TA table
 ## POST Request
+## VERSION v1.0
 ## URL - localhost:3000/api/tas
 ### Sample request body
     {
