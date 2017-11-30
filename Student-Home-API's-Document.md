@@ -3,12 +3,6 @@
 ### 400 - Bad Request
 ### 404 - Resource Not Found
 
-# API1 - Inserting new student home resources including announcements, messages, files for individual students.
-## POST request
-## VERSION v1.0
-## URL - localhost:3000/api/studenthome
-### Request Information
-***
 # Request Params used in the APIs
 | Param                              | Valid values                                           | Required |
 | ---------------------------------- | -------------------------------------------------------| -------- |
@@ -28,6 +22,12 @@
 | __v                                | Express generated                      |
 | _id                                | MongoDb generated id for each document |
 
+# API1 - Inserting new student home resources including announcements, messages, files for individual students.
+## POST request
+## VERSION v1.0
+## URL - localhost:3000/api/studenthome
+### Request Information
+***
 ### Sample request body -
 ```json 
 {
