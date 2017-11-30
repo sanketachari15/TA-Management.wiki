@@ -17,6 +17,7 @@
 | Seats                              | Number                                                 |     Yes  |
 | Announcements                      | Array of Strings                                       |     No   |
 | Messages                           | Array of messages                                      |     No   |
+| Files                              | Array of Strings                                       |     No   |
 
 ## Request Params for Messages
 | Param                              | Valid values                                           | Required |
