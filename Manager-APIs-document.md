@@ -30,6 +30,7 @@
 
 # API1 - Insert new entry into Manager table
 ## POST Request
+## VERSION v1.0
 ## URL - localhost:3000/api/manager
 ### Sample request body
     {
@@ -94,6 +95,7 @@
 
 # API2 - Get all entries from manager table
 ## GET Request
+## VERSION v1.0
 ## URL - localhost:3000/api/manager
 ### Sample response body
     [
@@ -165,7 +167,8 @@
 
 # API3 - Get manager by email
 ## GET Request
-## URL - localhost:3000/api/tas/ad@ufl.edu
+## VERSION v1.0
+## URL - localhost:3000/api/tas/as@ufl.edu
 ### Sample response body
     [
         {
@@ -174,7 +177,7 @@
             "FirstName": "Alice",
             "LastName": "Scott",
             "Sem": "Fall2017",
-            "Email": "ad@ufl.edu",
+            "Email": "as@ufl.edu",
             "files": [],
             "messages": [
                 {
