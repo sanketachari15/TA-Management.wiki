@@ -3,6 +3,7 @@
 ## Frontend
 1. Manager - Display student list, allow or reject applications
 2. Manager - Display announcements, messages, send messages
+3. Student Profile - Drag & Drop implemented for profile picture upload & UI modified
 
 
 ## Backend
