@@ -19,7 +19,7 @@
 | ---------------------------------- | -------------------------------------------------------| -------- |
 | From                               | String                                                 |     No   |
 | To                                 | String                                                 |     No   |
-| Message                            | String                                                 |     Yes  |
+| Message                            | String                                                 |     No   |
 
 
 # Some extra response params 
