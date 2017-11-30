@@ -3,7 +3,7 @@
 ### 400 - Bad Request
 ### 404 - Resource Not Found
 
-# Params used in the APIs
+# Request Params used in the APIs
 | Param                              | Valid values                                           | Required |
 | ---------------------------------- | -------------------------------------------------------| -------- |
 | UFID                               | Unique String                                          |     Yes  |
@@ -17,6 +17,13 @@
 | Email                              | String                                                 |     Yes  |
 | ResumeLink                         | String                                                 |     Yes  |
 | GPA                                | Number                                                 |     Yes  |
+
+# Some extra response params 
+| Param                              | Meaning                                         
+| ---------------------------------- | -------------------------------------- |
+| __v                                | Express generated                      |
+| _id                                | MongoDb generated id for each document |
+
 
 # API1 - Inserting a new student in the students table
 ## POST request
