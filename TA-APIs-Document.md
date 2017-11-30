@@ -1,3 +1,30 @@
+# Status Codes used in the APIs
+### 200 - OK
+### 400 - Bad Request
+### 404 - Resource Not Found
+# Request Params used in the APIs
+| Param                              | Valid values                                           | Required |
+| ---------------------------------- | -------------------------------------------------------| -------- |
+| UFID                               | String                                                 |     Yes  |
+| FirsttName                         | String                                                 |     Yes  |
+| LastName                           | String                                                 |     Yes  |
+| GradOrUndergrad                    | Undergrad or Grad                                      |     Yes  |
+| SchoolYear                         | Number                                                 |     Yes  |
+| Sem                                | Fall, Spring, Summer followed by year                  |     Yes  |
+| TAofCourse                         | String                                                 |     Yes  |
+| isTA                               | Boolean                                                |     Yes  |
+| Resume Link                        | String                                                 |     Yes  |
+| CourseMostInterestedIn             | Array of Strings                                       |     Yes  |
+| InterestLevel                      | Number                                                 |     Yes  |
+| Email                              | String                                                 |     Yes  |
+| GPA                                | Number                                                 |     Yes  |
+
+# Some extra response params 
+| Param                              | Meaning                                         
+| ---------------------------------- | -------------------------------------- |
+| __v                                | Express generated                      |
+| _id                                | MongoDb generated id for each document |
+
 # API1 - Getting all entries from TA table
 ## GET Request
 ## URL - localhost:3000/api/tas
