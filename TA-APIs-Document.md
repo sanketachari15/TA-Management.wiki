@@ -6,7 +6,7 @@
 | Param                              | Valid values                                           | Required |
 | ---------------------------------- | -------------------------------------------------------| -------- |
 | UFID                               | String                                                 |     Yes  |
-| FirsttName                         | String                                                 |     Yes  |
+| FirstName                         | String                                                 |     Yes  |
 | LastName                           | String                                                 |     Yes  |
 | GradOrUndergrad                    | Undergrad or Grad                                      |     Yes  |
 | SchoolYear                         | Number                                                 |     Yes  |
