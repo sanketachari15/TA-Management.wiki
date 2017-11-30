@@ -2,6 +2,7 @@
 ## POST Request
 ## URL - localhost:3000/api/professors
 ### Sample request body
+```json
 {  
   "FirstName": "Alper",  
   "LastName": "Ungor",  
@@ -10,7 +11,9 @@
   "WebsiteLink": "ungorTest",  
   "TeachingCourses": ["AOA", "Aproximation Algo"]  
 }  
+```
 ### Sample response body
+```json
 {  
     "__v": 0,  
     "FirstName": "Alper",  
@@ -24,11 +27,12 @@
         "Aproximation Algo"  
     ]  
 }  
-
+```
 # API2 - Getting all the professors from the professors table
 ## Get Request
 ## URL - localhost:3000/api/professors
 ### Sample response body
+```json
 {  
     "professors": [  
         {  
@@ -70,11 +74,12 @@
         }  
     ]  
 }  
-
+```
 # API3 - Getting a specific professor through professor email from the professors table
 ## Get Request
 ## URL - localhost:3000/api/professors/TestProf1TestProf1@ufl.edu
 ### Sample response body
+```json
 {  
     "professor": [  
         {  
@@ -91,3 +96,4 @@
         }  
     ]  
 }  
+```
