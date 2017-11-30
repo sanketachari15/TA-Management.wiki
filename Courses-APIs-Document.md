@@ -3,8 +3,30 @@
 ### 400 - Bad Request
 ### 404 - Resource Not Found
 
+# Request Params used in the APIs
+| Param                              | Valid values                                           | Required |
+| ---------------------------------- | -------------------------------------------------------| -------- |
+| Code                               | Unique String                                          |     Yes  |
+| Name                               | String                                                 |     Yes  |
+| Sem                                | Fall, Spring, Summer followed by year                  |     Yes  |
+| Department                         | String                                                 |     Yes  |
+| CourseCredits                      | Number                                                 |     Yes  |
+| ProfessorFullName                  | String                                                 |     Yes  |
+| ProfessorEmail                     | String                                                 |     Yes  |
+| CourseScheduleLink                 | String                                                 |     Yes  |
+| CourseSyllabusLink                 | String                                                 |     Yes  |
+| MaxStudents                        | Number                                                 |     Yes  |
+| TAs                                | Array of Strings of UFIDs                              |     Yes  |
+
+# Some extra response params 
+| Param                              | Meaning                                         
+| ---------------------------------- | -------------------------------------- |
+| __v                                | Express generated                      |
+| _id                                | MongoDb generated id for each document |
+
 # API1 - Inserting new course into the Courses table
 ## POST Request
+## VERSION v1.0
 ## URL - localhost:3000/api/courses
 ### Sample request body
 ```json
@@ -44,6 +66,7 @@
 ```
 # API2 - Getting all the courses from the Courses table
 ## GET Request
+## VERSION v1.0
 ## URL - localhost:3000/api/courses
 ### Sample response body
 ```json
@@ -103,6 +126,7 @@
 ```
 # API3 - Getting a specific course through course code from the Courses table
 ## GET Request
+## VERSION v1.0
 ## URL - localhost:3000/api/courses/Test1
 ### Sample response body
 ```json
@@ -129,6 +153,7 @@
 ```
 # API4 - Deleting a specific course through course code from the Courses table
 ## DELETE Request
+## VERSION v1.0
 ## URL - localhost:3000/api/courses/Test1
 ### Sample response body
 ```
@@ -155,6 +180,7 @@
 ```
 # API4 - Updating a specific course through course code from the Courses table
 ## PATCH Request
+## VERSION v1.0
 ## URL - localhost:3000/api/courses/Test1
 ### Sample request body
 ```json
