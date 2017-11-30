@@ -11,4 +11,7 @@ Visit the following to find the documentation for various backend APIs used in t
 7. TA API document
 
 Also to find various project sprints summery, visit - 
-Sprint1, Sprint2, Sprint3 and Sprint4 wikis.
+* Sprint1, 
+* Sprint2, 
+* Sprint3 and 
+* Sprint4 wikis.
