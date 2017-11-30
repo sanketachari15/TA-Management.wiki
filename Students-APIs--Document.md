@@ -3,24 +3,25 @@
 ### 400 - Bad Request
 ### 404 - Resource Not Found
 
+# Params used in the APIs
+| Param                              | Valid values                                           | Required |
+| ---------------------------------- | -------------------------------------------------------| -------- |
+| UFID                               | Unique String                                          |     Yes  |
+| FirstName                          | String                                                 |     Yes  |
+| LastName                           | String                                                 |     Yes  |
+| GradOrUndergrad                    | Grad & UnderGrad                                       |     Yes  |
+| SchoolYear                         | Number                                                 |     Yes  |
+| Sem                                | Fall, Spring, Summer followed by year                  |     Yes  |
+| CourseMostInterestedIn             | Array of Strings                                       |     Yes  |
+| InterestLevel                      | Number                                                 |     Yes  |
+| Email                              | String                                                 |     Yes  |
+| ResumeLink                         | String                                                 |     Yes  |
+| GPA                                | Number                                                 |     Yes  |
+
 # API1 - Inserting a new student in the students table
 ## POST request
 ## VERSION v1.0
 ## URL - localhost:3000/api/students
-### Request Param Information - 
-```info
-UFID - Required Unique String,
-FirstName - Required String,
-LastName - Required String,
-GradOrUndergrad - Required String with valid values - Grad & Undergrad,
-SchoolYear - Required Number with valid values - 1,2,3,4,
-Sem - Required String following pattern Fall, Spring, Summer followed by year,
-CourseMostInterestedIn - Required array of Strings,
-InterestLevel - Required Number,
-Email - Required String,
-ResumeLink - Optional String,
-GPA - Required Number
-```
 
 ### Sample request body - 
 ```json
