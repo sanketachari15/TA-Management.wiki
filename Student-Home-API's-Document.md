@@ -97,6 +97,7 @@
 ```
 # API2 - Getting student home resources including announcements, messages, files for a student.
 ## GET request
+## VERSION v1.0
 ## URL - localhost:3000/api/studenthome
 ### Sample response body - 
 ```json
