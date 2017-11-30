@@ -8,10 +8,13 @@
 
 ## Backend
 1. Created Manager model - Get, post requests.
+2. Created User model - Post request.
+3. User authorization.
 
 
 ## Backend Testing
 1. Test cases for Manager model.
+2. Test cases for User model.
 
 ## E2E Testing
 1. 8 test cases for Professor component
