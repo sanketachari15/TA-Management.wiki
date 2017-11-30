@@ -6,11 +6,12 @@
 # API1 - Inserting a new student in the students table
 ## POST request
 ## VERSION v1.0
-## URL - localhost:3000/students
+## URL - localhost:3000/api/students
 ### Request Information
 ***
 
 ### Sample request body - 
+```json
 {  
   "FirstName": "Sanket2",  
   "LastName": "Aachari2",  
@@ -22,8 +23,9 @@
   "Email": "sanketAachari2@ufl.edu",  
   "ResumeLink": "mnoTest"  
 }
-
+```
 ###  Sample response body - 
+```json
 {  
     "__v": 0,  
     "UFID": "123456",  
@@ -38,11 +40,12 @@
     "ResumeLink": "mnoTest",  
     "_id": "59e5475c59daa76734d5f1a8"  
 }
-
+```
 # API2 - Getting all the students in the student table
 ## GET request
-## URL - localhost:3000/students
+## URL - localhost:3000/api/students
 ### Sample response body - 
+```json
 {  
     "students": [  
         {  
@@ -87,11 +90,12 @@
         }  
     ]  
 }  
-
+```
 # API3 - Getting a specific student through UFID in the student table
 ## GET request
-## URL - localhost:3000/students/123456789011
+## URL - localhost:3000/api/students/123456789011
 ### Sample response body - 
+```json
 {  
     "student": [  
         {  
@@ -109,11 +113,12 @@
         }  
     ]  
 }  
-
+```
 # API4 - Deleting a specific student through UFID in the student table
 ## DELETE request
-## URL - localhost:3000/students/123456789011
+## URL - localhost:3000/api/students/123456789011
 ### Sample response body - 
+```json
 {  
     "student": {  
         "_id": "5a01dfc14a26730fb6eefbaf",  
@@ -134,13 +139,16 @@
         ]  
     }  
 }  
-
+```
 # API5 - Updating a specific student through UFID in the student table
 ## PATCH request
-## URL - localhost:3000/students/123456789011
+## URL - localhost:3000/api/students/123456789011
 ### Sample request body -
+```json
 { "InterestLevel": 5 }
+```
 ### Sample response body - 
+```json
 {  
     "student": {  
         "_id": "5a012efddfbf7cd906986e5b",  
@@ -160,3 +168,4 @@
         ]  
     }  
 }  
+```
