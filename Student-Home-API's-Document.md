@@ -9,6 +9,24 @@
 ## URL - localhost:3000/api/studenthome
 ### Request Information
 ***
+# Request Params used in the APIs
+| Param                              | Valid values                                           | Required |
+| ---------------------------------- | -------------------------------------------------------| -------- |
+| UFID                               | Unique String                                          |     Yes  |
+| FullName                           | String                                                 |     Yes  |
+| Email                              | String                                                 |     Yes  |
+| Sem                                | Fall, Spring, Summer followed by year                  |     Yes  |
+| Courses                            | Array of Strings                                       |     Yes  |
+| Course - name                      | Number                                                 |     Yes  |
+| Course - announcements             | Array of Strings                                       |     No   |
+| Course - Messages                  | Array of Strings                                       |     No   |
+| Course - Files                     | Array of Strings (Links)                               |     No   |
+
+# Some extra response params 
+| Param                              | Meaning                                         
+| ---------------------------------- | -------------------------------------- |
+| __v                                | Express generated                      |
+| _id                                | MongoDb generated id for each document |
 
 ### Sample request body -
 ```json 
