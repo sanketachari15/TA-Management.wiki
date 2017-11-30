@@ -227,7 +227,7 @@
         "TAofCourse": "COP5615: Distributed Operating Systems"
     }
 
-# API3 - Inserting new TA specific TA from TA table
+# API3 - Inserting new TA into the table
 ## POST Request
 ## VERSION v1.0
 ## URL - localhost:3000/api/tas
