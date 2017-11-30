@@ -7,8 +7,20 @@
 ## POST request
 ## VERSION v1.0
 ## URL - localhost:3000/api/students
-### Request Information - 
-***
+### Request Param Information - 
+```info
+**UFID** - Required Unique String,
+**FirstName** - Required String,
+**LastName** - Required String,
+**GradOrUndergrad** - Required String with valid values - Grad & Undergrad,
+**SchoolYear** - Required Number with valid values - 1,2,3,4,
+**Sem** - Required String following pattern Fall, Spring, Summer followed by year,
+**CourseMostInterestedIn** - Required array of Strings,
+**InterestLevel** - Required Number,
+**Email** - Required String,
+**ResumeLink** - Optional String,
+**GPA** - Required Number
+```
 
 ### Sample request body - 
 ```json
