@@ -7,6 +7,7 @@
 ## POST Request
 ## URL - localhost:3000/api/courses
 ### Sample request body
+```json
 {  
   "Code": "CN124",  
   "Name": "DOS",  
@@ -20,7 +21,9 @@
   "MaxStudents": 50,  
   "TAs": ["17162351"]  
 }
+```
 ### Sample response body
+```json
 {  
     "__v": 0,  
     "Code": "CN124",  
@@ -38,11 +41,12 @@
         "17162351"  
     ]  
 }  
-
+```
 # API2 - Getting all the courses from the Courses table
 ## GET Request
 ## URL - localhost:3000/api/courses
 ### Sample response body
+```json
 {  
     "courses": [  
         {  
@@ -96,11 +100,12 @@
         }  
     ]  
 }  
-
+```
 # API3 - Getting a specific course through course code from the Courses table
 ## GET Request
 ## URL - localhost:3000/api/courses/Test1
 ### Sample response body
+```json
 {  
     "course": [  
         {  
@@ -121,11 +126,12 @@
         }  
     ]  
 }  
-
+```
 # API4 - Deleting a specific course through course code from the Courses table
 ## DELETE Request
 ## URL - localhost:3000/api/courses/Test1
 ### Sample response body
+```
 {  
     "course": [  
         {  
@@ -146,16 +152,19 @@
         }  
     ]  
 }  
-
+```
 # API4 - Updating a specific course through course code from the Courses table
 ## PATCH Request
 ## URL - localhost:3000/api/courses/Test1
 ### Sample request body
+```json
 {  
     "ProfessorFullName": "TestProf3",  
     "MaxStudents": 100  
 }  
+```
 ### Sample response body
+```json
 {  
     "course": [  
         {  
@@ -176,3 +185,4 @@
         }  
     ]  
 }  
+```
