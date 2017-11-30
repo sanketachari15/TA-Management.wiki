@@ -17,3 +17,7 @@
 1. 8 test cases for Professor component
 2. 6 test cases for Manager component
 3. 8 test cases for Student Componet
+
+## Documentation
+1. Front-end documentation with GIFS
+2. Back-end documentations with all APIs and their response
