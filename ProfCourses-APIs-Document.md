@@ -34,6 +34,7 @@
 
 # API1 - Inserting a new entry into the profcourses table
 ## POST Request
+## VERSION v1.0
 ## URL - localhost:3000/api/profcourses
 ### Sample request body
     {
@@ -150,6 +151,7 @@
 
 # API2 - Getting all the entries from the profcourses table
 ## Get Request
+## VERSION v1.0
 ## URL - localhost:3000/api/profcourses
 ### Sample response body
     [
@@ -353,6 +355,7 @@
 
 # API3 - Delete a specific entry through professor's email from the profcourses table
 ## Delete Request
+## VERSION v1.0
 ## URL - localhost:3000/profcourses/yx@ufl.edu
 ### Sample response body
     {
@@ -412,4 +415,3 @@
             }
         ]
     }
-
