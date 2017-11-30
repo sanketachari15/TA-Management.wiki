@@ -1,3 +1,36 @@
+# Status Codes used in the APIs
+### 200 - OK
+### 400 - Bad Request
+### 404 - Resource Not Found
+# Request Params used in the APIs
+| Param                              | Valid values                                           | Required |
+| ---------------------------------- | -------------------------------------------------------| -------- |
+| FullName                           | String                                                 |     Yes  |
+| Email                              | String                                                 |     Yes  |
+| Sem                                | Fall, Spring, Summer followed by year                  |     Yes  |
+| Courses                            | Array of Courses                                       |     Yes  |
+
+## Request Params for Courses
+| Param                              | Valid values                                           | Required |
+| ---------------------------------- | -------------------------------------------------------| -------- |
+| Name                               | String                                                 |     Yes  |
+| Seats                              | Number                                                 |     Yes  |
+| Announcements                      | Array of Strings                                       |     No   |
+| Messages                           | Array of messages                                      |     No   |
+
+## Request Params for Messages
+| Param                              | Valid values                                           | Required |
+| ---------------------------------- | -------------------------------------------------------| -------- |
+| From                               | String                                                 |     No   |
+| To                                 | String                                                 |     No   |
+| Message                            | String                                                 |     No   
+
+# Some extra response params 
+| Param                              | Meaning                                         
+| ---------------------------------- | -------------------------------------- |
+| __v                                | Express generated                      |
+| _id                                | MongoDb generated id for each document |
+
 # API1 - Inserting a new entry into the profcourses table
 ## POST Request
 ## URL - localhost:3000/api/profcourses
